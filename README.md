@@ -17,7 +17,7 @@ A modern, responsive website for a digital marketing agency built with pure HTML
 - JavaScript (for interactivity)
 
 ## Live Demo
-[View Live Website](https://hafsariazkhan.github.io/digital-agency-website/)
+(https://hafsariazkhan.github.io/digital-agency-website/)
 
 ## Project Structure
 digital-agency-website/
